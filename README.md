@@ -1,0 +1,1 @@
+# An-Intelligent-Framework-for-Automated-Result-Scanning-and-academic-progress-monitoring-using-VLM
